@@ -808,7 +808,7 @@
         "storage.type.java"
       ],
       "settings": {
-        "foreground": "#CBC9C2"
+        "foreground": "#D0CEC8"
       }
     },
     {
@@ -931,7 +931,7 @@
     {
       "scope": "meta.template.expression",
       "settings": {
-        "foreground": "#CBC9C2"
+        "foreground": "#D0CEC8"
       }
     },
     {
@@ -1105,7 +1105,7 @@
     {
       "scope": "punctuation.definition.tag",
       "settings": {
-        "foreground": "#7E899A"
+        "foreground": "#8A93A1"
       }
     },
     {
@@ -1191,7 +1191,7 @@
     {
       "scope": "meta.structure.dictionary.key.python",
       "settings": {
-        "foreground": "#CBC9C2"
+        "foreground": "#D0CEC8"
       }
     },
     {
@@ -1203,13 +1203,13 @@
     {
       "scope": "entity.name.label",
       "settings": {
-        "foreground": "#CBC9C2"
+        "foreground": "#D0CEC8"
       }
     },
     {
       "scope": "entity.name",
       "settings": {
-        "foreground": "#CBC9C2"
+        "foreground": "#D0CEC8"
       }
     },
     {
@@ -1353,7 +1353,7 @@
     {
       "scope": ["markup.ignored", "markup.untracked"],
       "settings": {
-        "foreground": "#7E899A"
+        "foreground": "#8A93A1"
       }
     },
     {
@@ -1439,7 +1439,7 @@
         "entity.name.type.package.go"
       ],
       "settings": {
-        "foreground": "#CBC9C2"
+        "foreground": "#D0CEC8"
       }
     },
     {
@@ -1579,7 +1579,7 @@
     {
       "scope": ["string.unquoted.plain.out.yaml", "string.unquoted.block.yaml"],
       "settings": {
-        "foreground": "#C6C4BE"
+        "foreground": "#D0CEC8"
       }
     },
     {
@@ -1597,7 +1597,7 @@
     {
       "scope": ["source.graphql variable.definition", "source.graphql variable.argument"],
       "settings": {
-        "foreground": "#CBC9C2"
+        "foreground": "#D0CEC8"
       }
     },
     {
@@ -1679,7 +1679,7 @@
         "meta.definition.variable.initializer.ng"
       ],
       "settings": {
-        "foreground": "#CBC9C2"
+        "foreground": "#D0CEC8"
       }
     },
     {
@@ -1764,7 +1764,7 @@
     {
       "scope": "punctuation.definition.table.toml",
       "settings": {
-        "foreground": "#7E899A"
+        "foreground": "#8A93A1"
       }
     },
     {
@@ -1779,7 +1779,7 @@
         "punctuation.definition.document.end.yaml"
       ],
       "settings": {
-        "foreground": "#7A8FA0"
+        "foreground": "#8A93A1"
       }
     },
     {
@@ -1826,7 +1826,7 @@
     }
   ],
   "semanticTokenColors": {
-    "namespace": "#CBC9C2",
+    "namespace": "#D0CEC8",
     "class": "#ADA1D6",
     "class.defaultLibrary": "#81A1C1",
     "enum": "#76B4C7",
@@ -1847,7 +1847,7 @@
     "function": "#C99B78",
     "method": "#C99B78",
     "macro": "#96B8DB",
-    "label": "#CBC9C2",
+    "label": "#D0CEC8",
     "label:rust": "#D08770",
     "enum:haskell": "#ADA1D6",
     "comment": {
@@ -1875,7 +1875,7 @@
     "union": "#ADA1D6",
     "boolean": "#81A1C1",
     "keyword.controlFlow:rust": "#D29FC8",
-    "module:python": "#CBC9C2",
+    "module:python": "#D0CEC8",
     "magicFunction:python": "#C99B78",
     "intrinsic:python": "#81A1C1",
     "clsParameter:python": "#81A1C1",
