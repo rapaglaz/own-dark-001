@@ -1,3 +1,16 @@
+## [0.5.0](https://github.com/rapaglaz/own-dark-001/compare/v0.4.0...v0.5.0) (2026-12-12)
+
+### Changes
+
+* **theme:** align leftover neutral greys with palette ([91a6895](https://github.com/rapaglaz/own-dark-001/commit/91a68954d161bbea1de22260a12bd63dc3323a21))
+* **theme:** highlight regex operators ([737ae17](https://github.com/rapaglaz/own-dark-001/commit/737ae1707f8b350d207dc2783f04e8a99fd91970))
+* **theme:** improve toggle state and inactive label contrast ([b5e7d39](https://github.com/rapaglaz/own-dark-001/commit/b5e7d3905cac361ec1e0e0d58c3585b6a400ff80))
+* **theme:** keep TextMate keyword colors with semantic tokens ([17b3d25](https://github.com/rapaglaz/own-dark-001/commit/17b3d255bb37a84c2d909210720c0b6c80b70375))
+* **theme:** lighten regular comments ([f90b0ee](https://github.com/rapaglaz/own-dark-001/commit/f90b0ee8f6fca13cae32dcc0b44118ca6d9c7c6c))
+* **theme:** merge near-identical syntax colors ([529481c](https://github.com/rapaglaz/own-dark-001/commit/529481c95e75c2bf4da37331db7108fed8f8ca7c))
+* **theme:** mute as and satisfies in TypeScript ([e2d7cbd](https://github.com/rapaglaz/own-dark-001/commit/e2d7cbd8bda14b38bb355c2866e8640b9d53f69b))
+* **theme:** mute type-level operators in TypeScript ([54c465f](https://github.com/rapaglaz/own-dark-001/commit/54c465fc81f2a066dbfff27fb1fa0305067003f3))
+
 ## [0.4.0](https://github.com/rapaglaz/own-dark-001/compare/v0.3.43...v0.4.0) (2026-11-22)
 
 ### Changes
