@@ -8,12 +8,9 @@
 .vscode/**
 .vscodeignore
 node_modules/**
-package-lock.json
 package.json
 renovate.json
 screenshots/**
-vsc-extension-quickstart.md
-biome.json
 commitlint.config.js
 lefthook.yml
 pnpm-lock.yaml
