@@ -921,7 +921,6 @@
         "punctuation.definition.character-class.regexp",
         "punctuation.character.set.begin.regexp",
         "punctuation.character.set.end.regexp",
-        "keyword.operator.negation.regexp",
         "support.other.parenthesis.regexp"
       ],
       "settings": {
@@ -940,15 +939,17 @@
       }
     },
     {
-      "scope": ["keyword.operator.or.regexp", "keyword.control.anchor.regexp"],
+      "scope": [
+        "keyword.operator.or.regexp",
+        "keyword.control.anchor.regexp",
+        "keyword.operator.quantifier.regexp",
+        "keyword.operator.negation.regexp",
+        "keyword.operator.disjunction.regexp",
+        "support.other.match.begin.regexp",
+        "support.other.match.end.regexp"
+      ],
       "settings": {
-        "foreground": "#76B4C7"
-      }
-    },
-    {
-      "scope": "keyword.operator.quantifier.regexp",
-      "settings": {
-        "foreground": "#76B4C7"
+        "foreground": "#96B8DB"
       }
     },
     {
