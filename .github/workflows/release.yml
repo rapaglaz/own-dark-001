@@ -6,6 +6,13 @@ name: Release
 on:
   push:
     tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  # Repeats the release of an existing tag with the current workflow, for example after a failed publish.
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing version tag, for example v0.5.0
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -15,11 +22,23 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      # Marketplace Trusted Publishing exchanges the GitHub OIDC token for a short-lived credential.
+      id-token: write
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
 
     steps:
+      - name: Validate tag
+        run: |
+          case "$TAG" in
+            v[0-9]*.[0-9]*.[0-9]*) ;;
+            *) echo "Expected a version tag like v0.5.0, got: $TAG" >&2; exit 1 ;;
+          esac
+
       - name: Check out code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ env.TAG }}
           # git-cliff needs the history and the tags to find the commits of this version.
           fetch-depth: 0
 
@@ -40,15 +59,19 @@ jobs:
       # File name without the "v", the same as in the former releases.
       - name: Package extension
         run: |
-          echo "VSIX=own-dark-001-${GITHUB_REF_NAME#v}.vsix" >> "$GITHUB_ENV"
-          pnpm exec vsce pack --no-dependencies -o "own-dark-001-${GITHUB_REF_NAME#v}.vsix"
+          echo "VSIX=own-dark-001-${TAG#v}.vsix" >> "$GITHUB_ENV"
+          pnpm exec vsce pack --no-dependencies -o "own-dark-001-${TAG#v}.vsix"
 
+      # Skipped when the release exists already, so that a repeated run only publishes.
       - name: Create GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" "$VSIX" --verify-tag --title "${GITHUB_REF_NAME#v}" --notes-file release-notes.md
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "The GitHub release $TAG exists already."
+          else
+            gh release create "$TAG" "$VSIX" --verify-tag --title "${TAG#v}" --notes-file release-notes.md
+          fi
 
       - name: Publish to Marketplace
-        env:
-          VSCE_PAT: ${{ secrets.VSCE_PAT }}
-        run: pnpm exec vsce publish --packagePath "$VSIX"
+        run: pnpm exec vsce publish --oidc --packagePath "$VSIX"
