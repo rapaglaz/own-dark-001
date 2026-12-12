@@ -784,6 +784,23 @@
       }
     },
     {
+      "scope": [
+        "source.ts keyword.control.as",
+        "source.tsx keyword.control.as",
+        "source.js keyword.control.as",
+        "keyword.control.satisfies"
+      ],
+      "settings": {
+        "foreground": "#7C8FB2"
+      }
+    },
+    {
+      "scope": ["meta.import keyword.control.as", "meta.export keyword.control.as"],
+      "settings": {
+        "foreground": "#9D89B0"
+      }
+    },
+    {
       "scope": "keyword",
       "settings": {
         "foreground": "#86ACD4"
