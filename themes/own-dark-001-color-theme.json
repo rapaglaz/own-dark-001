@@ -725,7 +725,7 @@
     {
       "scope": ["comment", "comment.block", "comment.line"],
       "settings": {
-        "foreground": "#7A7E85",
+        "foreground": "#82868E",
         "fontStyle": ""
       }
     },
@@ -1866,7 +1866,7 @@
     "label:rust": "#D08770",
     "enum:haskell": "#ADA1D6",
     "comment": {
-      "foreground": "#7A7E85",
+      "foreground": "#82868E",
       "italic": false
     },
     "comment.documentation": {
