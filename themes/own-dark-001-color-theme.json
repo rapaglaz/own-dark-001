@@ -769,6 +769,21 @@
       }
     },
     {
+      "scope": [
+        "keyword.operator.expression.keyof",
+        "keyword.operator.expression.infer",
+        "keyword.operator.expression.is",
+        "keyword.operator.expression.extends",
+        "meta.type.annotation keyword.operator.expression.typeof",
+        "meta.type.declaration keyword.operator.expression.typeof",
+        "meta.return.type keyword.operator.expression.typeof",
+        "meta.type.parameters keyword.operator.expression.typeof"
+      ],
+      "settings": {
+        "foreground": "#7C8FB2"
+      }
+    },
+    {
       "scope": "keyword",
       "settings": {
         "foreground": "#86ACD4"
